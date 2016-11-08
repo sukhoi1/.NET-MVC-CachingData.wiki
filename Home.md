@@ -1,2 +1,3 @@
 * Basic Cache
-* AbsoluteTimeCaching
+* NoSlidingExpiration
+* NoAbsoluteExpiration
